@@ -17,3 +17,9 @@ Spearhead sustainable blog.
 * spearhead-menu
 
 Spearhead sustainable restaurant menu.
+
+## Catalog
+
+* spearhead-catalog
+
+Spearhead sustainable product catalog.
