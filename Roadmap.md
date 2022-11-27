@@ -24,6 +24,8 @@ Spearhead sustainable restaurant menu.
 
 Spearhead sustainable product catalog.
 
-## Forums
+## Forum
+
+* spearhead-forum
 
 Spearhead sustainable online forum.
