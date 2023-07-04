@@ -107,6 +107,15 @@ Give it about a minute the refresh the page. There will be a banner accross the 
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 07 48 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1c669d4a-a7d4-4bb3-bb7c-9f8611e4713b">
 
+Verify the website serves the test JSON properly by visiting the below url in the browser but using your repos domain name and repo.
+
+* https://thenetzero.github.io/spearhead-objects-prod/test/one.json
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 12 00 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/4ea5bda3-d609-4819-92cd-06aac82b5b72">
+
+
+
+
 
 
 
