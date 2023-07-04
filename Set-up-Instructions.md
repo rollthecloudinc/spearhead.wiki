@@ -50,11 +50,9 @@ Navigate back to the tab/window with the reset form and enter the code in the to
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 41 27 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/a5401d26-2bc5-45b0-bbb3-e8d1347131e7">
 
-Once the password is changed you will be redirected back to the main login.
+Once the password is changed you will be redirected back to the main login. Login using your Github username and password.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 43 39 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/664068f9-6307-45b6-889c-8f7f7cedfeac">
-
-Login using your Github username and password.
 
 
 
