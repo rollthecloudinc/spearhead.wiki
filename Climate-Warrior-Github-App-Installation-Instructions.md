@@ -58,7 +58,7 @@ Now open a new tab and visit the Climate Warrior app Github App page. https://gi
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 40 37 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/fc8d2508-f4d1-4633-bdd9-5566edcbae81">
 
-Click the install button to install the Github App under your Github Account that was used for the app registration, authorization process. The Github App needs be configured to write to either all repos under your account or specific repos. We HIGHLY recommend limiting access to specific repos until others are needed.
+Click the install button to install the Github App under your Github Account that was used for the app registration, authorization process. The Github App needs be configured to write to either all repos under your account or specific repos. We HIGHLY recommend limiting access to specific repos until others are needed. Once the repo access is configured click the button below "Install and Authorize".
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 43 27 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/20b18414-ab04-4c0e-a5b1-fb950d353aef">
 
