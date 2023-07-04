@@ -40,6 +40,8 @@ The following tokens need to be replaced.
 * {TOKEN_GTHUB_OBJECTS_REPO} ie. The repo created in the instructions to install the Climate Warrior App.
 * {TOKEN_GITHUB_PAGES_URL} ie. The pages website URL in the instructions to install the climate Warrior App.
 
+NOTE: There are also AWS Opensearch URLs that would need to be replaced. However, search isn't yet available for none rollthecloudinc accounts. However, we do plan to allow AWS Opensearch to be used for outside accounts using AWS Opensearch serverless.
+
 ```javascript
 // This file can be replaced during build by using the `fileReplacements` array.
 // `ng build --prod` replaces `environment.ts` with `environment.prod.ts`.
