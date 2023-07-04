@@ -20,7 +20,7 @@ Open terminal on your machine navigate to the directory that you want to place t
 git clone https://github.com/thenetzero/spearhead.git
 ```
 
-Once cloned navigate to the folder containing the project and install the the npm packages. If you don't have node.JS already installed install Node.JS first or nvm. We recommend to install nvm to easily manage and switch between multiple node versions.
+Once cloned navigate to the folder containing the project and install the the npm packages. If you don't have node.JS already installed install Node.JS first or nvm. We recommend to install nvm to easily manage and switch between multiple node versions. The recommended node version is v18.16.0.
 
 * Node.JS: https://nodejs.org/en
 * NVM: https://github.com/nvm-sh/nvm
