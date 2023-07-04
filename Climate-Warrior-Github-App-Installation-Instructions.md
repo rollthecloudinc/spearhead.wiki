@@ -76,6 +76,11 @@ Once Insomnia is installed open the app. Create a new POST request to the below 
 
 <img width="1428" alt="Screen Shot 2023-07-04 at 12 52 20 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1bdcab63-c901-4be4-b5c1-4f02c4acba9f">
 
+Send the request. Upon success the response will be the written document including the user id of the creator. Verify the write by navigating to the repository in your Github account.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 12 50 13 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/40409ca6-a5e7-423e-948a-0a918a8f2c10">
+
+
 
 
 
