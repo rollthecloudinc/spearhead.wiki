@@ -103,6 +103,11 @@ On the pages settings Page under "Branch" heading select "master" and click "Sav
 
 <img width="1439" alt="Screen Shot 2023-07-04 at 1 05 10 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/5aef8474-761a-4624-be46-79ba75107d19">
 
+Give it about a minute the refresh the page. There will be a banner accross the top with the new Github pages website.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 07 48 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1c669d4a-a7d4-4bb3-bb7c-9f8611e4713b">
+
+
 
 
 
