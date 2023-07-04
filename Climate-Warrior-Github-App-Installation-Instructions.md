@@ -113,6 +113,11 @@ Verify the website serves the test JSON properly by visiting the below url in th
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 12 00 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/4ea5bda3-d609-4819-92cd-06aac82b5b72">
 
+At this point your Github account is now fully integrated with the Climate Warrior App. The HEDGE API can be used to write to any repo that the Github App is granted permission through the Climate Warrior App Configuration settings located under Integration / Applications inside your Github accounts settings page.
+
+<img width="1439" alt="Screen Shot 2023-07-04 at 1 19 09 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/f62e6b80-3d3c-4a3e-89b8-a5917a217935">
+
+
 
 
 
