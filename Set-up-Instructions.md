@@ -18,6 +18,59 @@ Visit your email associated with your Github account. The Github App sign-up pro
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 35 49 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/f8ce953d-85b3-4cd4-8d18-b707d855fafa">
 
+The email sent will contain a one time temporary password. Copy the temp password and visit the following url apart of the Github App installation website. https://vertigo.druidcloud.app/pages/create-panel-page
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 39 01 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1e50c6ee-bca0-44b7-a396-14b993337b8e">
+
+Click the menu icon in the upper left corner to reveal a login button.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 39 20 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/2a41902c-2da8-4cab-9fb4-dd089e545107">
+
+Click the login button to be redirected to the Climate Warrior app secure single sign on page.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 39 31 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/d291efd3-26f4-4478-9ea0-90a4c014410c">
+
+Input your Github username and temp password.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 39 31 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/278d9324-3ecc-4ea1-a29f-7ed20ac3c020">
+
+Click sign on button and message should be displayed to enter username again to reset password. Enter GitHub username and click button "Reset Password".
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 41 15 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b9d84b63-7df4-4af5-a8d1-7d3f0f0198b7">
+
+Visit your email account once again in a different tab. An email will have been sent from no-reply@verificationemail.com. The email will contain the code to be used to reset your password.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 52 58 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/e5e7e9d0-fe72-4cc7-a43f-21f3d511db72">
+
+Open the verification email and copy the code inside.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 54 00 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b597bc3e-5a9d-46e3-8170-3c4574ef54ef">
+
+Navigate back to the tab/window with the reset form and enter the code in the top field and your new, secure password for your Climate Warrior App user. The Climate Warrior App user is a completely separate user from your Github user maintained internally RollTheCloud / Climate Warrior App. Once info is entered click "Change Password" button to complete process.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 41 27 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/a5401d26-2bc5-45b0-bbb3-e8d1347131e7">
+
+Once the password is changed you will be redirected back to the main login.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 43 39 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/664068f9-6307-45b6-889c-8f7f7cedfeac">
+
+Login using your Github username and password.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
