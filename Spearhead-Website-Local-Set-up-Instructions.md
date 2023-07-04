@@ -172,4 +172,7 @@ Now you can begin creating website pages using Quell editor by visiting the foll
 
 Login using the username and password from the instructions for installing the Climate Warrior App.
 
+<img width="1440" alt="Screen Shot 2023-07-04 at 4 32 35 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/542e21df-e017-490e-b874-bfd44e13da42">
+
+
 
