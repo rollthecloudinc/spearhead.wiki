@@ -89,6 +89,21 @@ Send the request. Upon success the response will be the written document includi
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 50 13 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/40409ca6-a5e7-423e-948a-0a918a8f2c10">
 
+Set-up the repo as a Github Pages website. Visit the repository settings.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 01 14 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/58518a64-a190-41f3-956e-e90cf6ec911a">
+
+Go down to the "Pages" link on the repo settings and click.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 02 32 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b8201aab-76eb-4485-be86-3237be201a9c">
+
+On the pages settings Page under branch heading selected "master" and click "Save" to deploy the repo as a Github pages website.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 03 41 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/c2ad8b40-47bd-4b4e-839b-d6fcf8b007d4">
+
+
+
+
 
 
 
