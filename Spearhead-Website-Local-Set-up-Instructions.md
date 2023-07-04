@@ -36,6 +36,7 @@ Once the packages are installed replace the file _/projects/spear/src/environmen
 The following tokens need to be replaced.
 
 * {TOKEN_GITHUB_USER} ie. The Github user account that the Climate Warrior App was installed.
+* {TOKEN_GTHUB_REPO} - ie. The repo created in this set of instructions using rollthecloudinc/spearhead as a template.
 * {TOKEN_GTHUB_OBJECTS_REPO} ie. The repo created in the instructions to install the Climate Warrior App.
 * {TOKEN_GITHUB_PAGES_URL} ie. The pages website URL in the instructions to install the climate Warrior App.
 
