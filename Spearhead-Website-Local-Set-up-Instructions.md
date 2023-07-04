@@ -14,4 +14,7 @@ Grab the clone url and clone the repo to your local machine.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 34 01 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/fb999a59-bbf6-47cb-bc9f-caee35cc8492">
 
+```bash
+git clone https://github.com/thenetzero/spearhead.git
+```
 
