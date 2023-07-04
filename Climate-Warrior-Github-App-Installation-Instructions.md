@@ -70,7 +70,14 @@ Go back to the Github app website and login again to obtain an id_token. Copy th
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 13 00 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b9d82f76-9f29-49b3-bb9d-713fe33fb96e">
 
-Once Insomnia is installed open the app.
+Once Insomnia is installed open the app. Create a new POST request to the below API end-point using the id_token copied from the previous step. Also enter a document for verifying write success as the json body.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 12 50 28 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/94368990-8499-4b5c-bd7f-21a39731a8c7">
+
+<img width="1428" alt="Screen Shot 2023-07-04 at 12 52 20 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/1bdcab63-c901-4be4-b5c1-4f02c4acba9f">
+
+
+
 
 
 
