@@ -33,6 +33,12 @@ npm install
 
 Once the packages are installed replace the file _/projects/spear/src/environments/environment.ts_ with the below contents instead.
 
+The following tokens need to be replaced.
+
+* {TOKEN_GITHUB_USER}
+* {TOKEN_GTHUB_REPO}
+* {TOKEN_GITHUB_PAGES_URL}
+
 ```javascript
 // This file can be replaced during build by using the `fileReplacements` array.
 // `ng build --prod` replaces `environment.ts` with `environment.prod.ts`.
