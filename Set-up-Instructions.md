@@ -14,6 +14,13 @@ Upon Successful Climate Warrior Github app installation a JSON string of user in
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 32 52 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/59be9d57-a13b-44f4-b00d-4ff90f0be4e5">
 
+Visit your email associated with your Github account. The Github App sign-up process will have sent an email from sso@druidcloud.io titled "Greetings, Username".
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 35 49 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/f8ce953d-85b3-4cd4-8d18-b707d855fafa">
+
+
+
+
 
 
 
