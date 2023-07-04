@@ -97,10 +97,11 @@ Go down to the "Pages" link on the repo settings and click.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 02 32 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b8201aab-76eb-4485-be86-3237be201a9c">
 
-On the pages settings Page under branch heading selected "master" and click "Save" to deploy the repo as a Github pages website.
+On the pages settings Page under "Branch" heading select "master" and click "Save" to deploy the repo as a Github pages website.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 03 41 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/c2ad8b40-47bd-4b4e-839b-d6fcf8b007d4">
 
+<img width="1439" alt="Screen Shot 2023-07-04 at 1 05 10 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/5aef8474-761a-4624-be46-79ba75107d19">
 
 
 
