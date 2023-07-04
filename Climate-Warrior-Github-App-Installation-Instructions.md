@@ -54,6 +54,13 @@ Once the password is changed you will be redirected back to the main login. Logi
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 43 39 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/664068f9-6307-45b6-889c-8f7f7cedfeac">
 
+Now open a new tab and visit the Climate Warrior app Github App page. https://github.com/apps/climate-warrior-official
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 12 40 37 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/fc8d2508-f4d1-4633-bdd9-5566edcbae81">
+
+Click the install button to install the Github App under your Github Account that was used for the app registration, authorization process.
+
+
 Once this process is complete you will be able to use our #CarbonHack22 award winning Climate Aware database HEDGE to store JSON and media files. All your requests through HEDGE will also have SCI tracked. The SCI will be made available in the future via both a public end-point and interactive dashboard. HEDGE is the official data store for Quell and Spearhead. The critical component allowing neutralization of databases and costs typically associated with hosting a website and/or app.
 
 To test HEDGE we recommend downloading Insomnia. https://insomnia.rest/
