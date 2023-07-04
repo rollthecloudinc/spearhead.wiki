@@ -7,3 +7,6 @@ Once installation of the Climate Warrior App is complete create a new repository
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 22 34 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/2026d822-1154-44f1-a750-41069355e108">
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 1 24 19 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/63f330f4-efcf-420a-94bf-8389e9a7d5ed">
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 1 32 10 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b90aadd7-08a8-4e8e-885e-f2f3dd05551d">
+
