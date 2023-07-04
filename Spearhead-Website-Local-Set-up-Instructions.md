@@ -35,9 +35,9 @@ Once the packages are installed replace the file _/projects/spear/src/environmen
 
 The following tokens need to be replaced.
 
-* {TOKEN_GITHUB_USER}
-* {TOKEN_GTHUB_REPO}
-* {TOKEN_GITHUB_PAGES_URL}
+* {TOKEN_GITHUB_USER} ie. The Github user account that the Climate Warrior App was installed.
+* {TOKEN_GTHUB_OBJECTS_REPO} ie. The repo created in the instructions to install the Climate Warrior App.
+* {TOKEN_GITHUB_PAGES_URL} ie. The pages website URL in the instructions to install the climate Warrior App.
 
 ```javascript
 // This file can be replaced during build by using the `fileReplacements` array.
@@ -68,12 +68,12 @@ const signingKeys = {
 
 export const environment = {
   production: true,
-  site: 'spearhead',
+  site: '{TOKEN_GITHUB_USER}-{TOKEN_GTHUB_REPO}',
   apiGatewaySettings: {
-    endpointUrl: 'https://edge.hedge.earth/octostore/{TOKEN_GITHUB_USER}/{TOKEN_GTHUB_REPO}/shapeshifter',
+    endpointUrl: 'https://edge.hedge.earth/octostore/{TOKEN_GITHUB_USER}/{TOKEN_GTHUB_OBJECTS_REPO}/shapeshifter',
   },
   mediaSettings: {
-    endpointUrl: 'https://edge.hedge.earth/octostore/{TOKEN_GITHUB_USER}/{TOKEN_GTHUB_REPO}/media',
+    endpointUrl: 'https://edge.hedge.earth/octostore/{TOKEN_GITHUB_USER}/{TOKEN_GTHUB_OBJECTS_REPO}/media',
     cloudinaryUrl: 'https://api.cloudinary.com/v1_1/dj4vvkgzw',
     uploadPreset: 'i0hm4opm',
     imageUrl: 'https://edge.hedge.earth/octostore/{TOKEN_GITHUB_USER}/{TOKEN_GTHUB_REPO}',
