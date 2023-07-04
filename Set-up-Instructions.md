@@ -10,6 +10,13 @@ Click install app which will redirect to Github for the app to be installed unde
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 10 59 28 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/29674d6d-0185-44e2-bd68-27b6fa4f6924">
 
+Upon Successful Climate Warrior Github app installation a JSON string of user info will be shown including your new user id ie. UserSub.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 11 32 52 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/59be9d57-a13b-44f4-b00d-4ff90f0be4e5">
+
+
+
+
 
 
 
