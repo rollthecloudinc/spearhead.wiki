@@ -56,6 +56,15 @@ Once the password is changed you will be redirected back to the main login. Logi
 
 Once this process is complete you will be able to use our #CarbonHack22 award winning Climate Aware database HEDGE to store JSON and media files. All your requests through HEDGE will also have SCI tracked. The SCI will be made available in the future via both a public end-point and interactive dashboard. HEDGE is the official data store for Quell and Spearhead. The critical component allowing neutralization of databases and costs typically associated with hosting a website and/or app.
 
+To test HEDGE we recommend downloading Insomnia.
+
+Once Insomnia is installed open the app.
+
+Go back to the Github app website and login again to obtain an id_token. Copy the id_token from the browser dev tools.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 12 13 00 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b9d82f76-9f29-49b3-bb9d-713fe33fb96e">
+
+
 
 
 
