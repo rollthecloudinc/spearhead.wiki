@@ -31,14 +31,14 @@ Once node or nvm is installed with the latest node version install the npm packa
 npm install
 ```
 
-Once the packages are installed replace the file /projects/spear/src/environments/environment.ts with the below contents instead.
+Once the packages are installed replace the file _/projects/spear/src/environments/environment.ts_ with the below contents instead.
 
+```javascript
 // This file can be replaced during build by using the `fileReplacements` array.
 // `ng build --prod` replaces `environment.ts` with `environment.prod.ts`.
 // The list of file replacements can be found in `angular.json`.
 // https://cognito-idp.{region}.amazonaws.com/{userPoolId}/.well-known/jwks.json.
 
-```json
 const signingKeys = {
   "keys": [ 
     {
