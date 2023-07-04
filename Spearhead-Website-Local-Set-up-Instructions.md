@@ -154,4 +154,8 @@ export const environment = {
  */
 // import 'zone.js/plugins/zone-error';  // Included with Angular CLI.
 ```
+Once replacing the above file contents and tokens start the app in port 4000 by running the below command in the root of the project directory where the package.json file is located.
 
+```bash
+npm run start
+```
