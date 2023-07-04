@@ -25,7 +25,7 @@ Once cloned navigate to the folder containing the project and install the the np
 * Node.JS: https://nodejs.org/en
 * NVM: https://github.com/nvm-sh/nvm
 
-Once node or nvm is installed with the latest node version install the npm pages using the below command.
+Once node or nvm is installed with the latest node version install the npm packages using the below command.
 
 ```bash
 npm install
