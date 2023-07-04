@@ -54,6 +54,8 @@ Once the password is changed you will be redirected back to the main login. Logi
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 11 43 39 AM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/664068f9-6307-45b6-889c-8f7f7cedfeac">
 
+Once this process is complete you will be able to use our #CarbonHack22 award winning Climate Aware database HEDGE to store JSON and media files.
+
 
 
 
