@@ -159,3 +159,8 @@ Once replacing the above file contents and tokens start the app on port 4000 by 
 ```bash
 npm run start
 ```
+
+You will see several warnings Ignore that.
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 4 26 45 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/62d11461-8109-45af-84c8-fc5e4e2556e6">
+
