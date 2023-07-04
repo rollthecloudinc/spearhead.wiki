@@ -70,7 +70,16 @@ Go back to the Github app website and login again to obtain an id_token. Copy th
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 13 00 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/b9d82f76-9f29-49b3-bb9d-713fe33fb96e">
 
-Once Insomnia is installed open the app. Create a new POST request to the below API end-point using the id_token copied from the previous step. Also enter a document for verifying write success as the json body.
+Once Insomnia is installed open the app. Create a new POST request to the below API end-point using the id_token copied from the previous step. Also enter a document for verifying write success as the json body. Replace {user} and {repo} in the below url with your Github username and repo that you granted the Climate Warrior Github app access to in the previous Github App installation step.
+
+* url: https://edge.hedge.earth/octostore/{user}/{repo}/shapeshifter/test/one
+body:
+```json
+{
+	"id": "one",
+	"title": "tracxxxxxxxxe"
+}
+```
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 12 50 28 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/94368990-8499-4b5c-bd7f-21a39731a8c7">
 
