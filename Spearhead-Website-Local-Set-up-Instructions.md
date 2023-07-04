@@ -164,3 +164,10 @@ You will see several warnings Ignore that.
 
 <img width="1440" alt="Screen Shot 2023-07-04 at 4 26 45 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/62d11461-8109-45af-84c8-fc5e4e2556e6">
 
+Now you can begin creating website pages using Quell editor by visiting the following url.
+
+* http://localhost:4000/pages/create-panel-page
+
+<img width="1440" alt="Screen Shot 2023-07-04 at 4 28 47 PM" src="https://github.com/rollthecloudinc/spearhead/assets/73197190/2850e706-1190-4f2a-a4f8-bb583c456c86">
+
+
