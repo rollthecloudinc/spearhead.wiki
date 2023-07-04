@@ -1,1 +1,3 @@
 Spearhead uses HEDGE the official data store for saving content. First follow the installation instructions for the RTC Climate Warrior App to gain access to the HEDGE API supercharging your repos with a powerful REST API for easy writes directly in the browser that are climate aware and track SCI.
+
+https://github.com/rollthecloudinc/spearhead/wiki/Climate-Warrior-Github-App-Installation-Instructions
