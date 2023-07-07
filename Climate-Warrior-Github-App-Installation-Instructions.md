@@ -1,4 +1,4 @@
->> We send transactional emails via AWS SES. Our AWS SES account is currently in sandbox mode. Prior to following these instructions send an email to hi@rollthecloud.com with your Github primary email address. We will write you back once the email address is can be sent transactional emails required for registration.
+>> We send transactional emails via AWS SES. Our AWS SES account is currently in sandbox mode. Prior to following these instructions send an email to hi@rollthecloud.com with your Github primary email address. We will write you back once the email address can be sent the transactional email required for registration.
 
 Visit https://github.com/rollthecloudinc/spearhead-objects-prod and create new repository by using the repo as a template.
 
