@@ -560,3 +560,95 @@ if err != nil {
 ```
 
 Please note: The secret value is encrypted using the NaCl box construction, which is a public-key authenticated encryption scheme. Also, the GitHub API has rate limits, and authenticated requests get a higher limit than unauthenticated requests. Please be aware of these limits and ensure your application respects them.
+
+## Add Environment Secret
+
+Adding a secret to a specific environment can be done in a similar way to adding a repo secret, but instead of using the ActionsService.CreateOrUpdateRepoSecret method, you would use the ActionsService.CreateOrUpdateEnvironmentSecret method.
+
+Here is a sample function:
+
+```go
+package main
+
+import (
+	"context"
+	"encoding/base64"
+	"github.com/google/go-github/v33/github"
+	"golang.org/x/crypto/nacl/box"
+	"crypto/rand"
+)
+
+type EnvironmentSecretArgs struct {
+	Ctx               context.Context
+	Client            *github.Client
+	RepoName          string
+	RepoOwner         string
+	EnvironmentName   string
+	SecretName        string
+	SecretValue       string
+}
+
+// AddEnvironmentSecret creates or updates an environment secret
+func AddEnvironmentSecret(args *EnvironmentSecretArgs) error {
+	// Get the public key
+	key, _, err := args.Client.Actions.GetRepoPublicKey(args.Ctx, args.RepoOwner, args.RepoName)
+	if err != nil {
+		return err
+	}
+
+	// Decode the public key
+	publicKeyBytes, err := base64.StdEncoding.DecodeString(*key.Key)
+	if err != nil {
+		return err
+	}
+
+	var publicKey [32]byte
+	copy(publicKey[:], publicKeyBytes)
+
+	// Encrypt the secret
+	nonce := make([]byte, 24)
+	if _, err := rand.Read(nonce); err != nil {
+		return err
+	}
+
+	encryptedSecret := box.Seal(nonce, []byte(args.SecretValue), (*[24]byte)(nonce), &publicKey, nil)
+
+	// Base64 encode the encrypted secret
+	encryptedValue := base64.StdEncoding.EncodeToString(encryptedSecret)
+
+	// Create the secret
+	secret := &github.EncryptedSecret{
+		Name:           args.SecretName,
+		KeyID:          *key.KeyID,
+		EncryptedValue: encryptedValue,
+	}
+
+	_, err = args.Client.Actions.CreateOrUpdateEnvironmentSecret(args.Ctx, args.RepoOwner, args.RepoName, args.EnvironmentName, secret)
+	if err != nil {
+		return err
+	}
+
+	return nil
+}
+```
+
+You can call the function like this:
+
+```go
+args := &EnvironmentSecretArgs{
+	Ctx:              context.Background(),
+	Client:           client, // your configured github client
+	RepoName:         "my-repo",
+	RepoOwner:        "repo-owner",
+	EnvironmentName:  "my-env",
+	SecretName:       "my-secret",
+	SecretValue:      "hello",
+}
+
+err := AddEnvironmentSecret(args)
+if err != nil {
+	// handle error
+}
+```
+
+Please note: The secret value is encrypted using the NaCl box construction, which is a public-key authenticated encryption scheme. Also, the GitHub API has rate limits, and authenticated requests get a higher limit than unauthenticated requests. Please be aware of these limits and ensure your application respects them.
