@@ -652,3 +652,56 @@ if err != nil {
 ```
 
 Please note: The secret value is encrypted using the NaCl box construction, which is a public-key authenticated encryption scheme. Also, the GitHub API has rate limits, and authenticated requests get a higher limit than unauthenticated requests. Please be aware of these limits and ensure your application respects them.
+
+# Deploy Github pages site
+
+It's important to note that automating the 2-factor authentication (2FA) process is generally not recommended for security reasons. 2FA is designed to protect your account by requiring an additional layer of verification, and automating this process can potentially expose your account to risks.
+
+However, if you still want to proceed, Playwright supports waiting for and filling in prompts, which could be used for the 2FA step. You'll also need to use the Authy API to retrieve the 2FA token.
+
+Here's an example of how you might do this:
+
+```javascript
+const playwright = require('playwright');
+const axios = require('axios'); // Used to make HTTP requests to the Authy API
+
+async function enableGithubPages(username, password, repo, authyApiKey, authyId) {
+  const browser = await playwright.chromium.launch();
+  const context = await browser.newContext();
+  const page = await context.newPage();
+
+  // Navigate to GitHub and log in
+  await page.goto('https://github.com/login');
+  await page.fill('input[name="login"]', username);
+  await page.fill('input[name="password"]', password);
+  await page.click('input[name="commit"]');
+
+  // Wait for the 2FA prompt
+  await page.waitForSelector('input[name="otp"]');
+
+  // Get the 2FA token from the Authy API
+  const authyResponse = await axios.get(`https://api.authy.com/protected/json/onetouch/${authyId}/status?api_key=${authyApiKey}`);
+  const token = authyResponse.data.approval_request.transaction.token;
+
+  // Fill in the 2FA token
+  await page.fill('input[name="otp"]', token);
+  await page.click('button[type="submit"]');
+
+  // Navigate to the repository settings
+  await page.goto(`https://github.com/${username}/${repo}/settings/pages`);
+
+  // Enable GitHub Pages (assuming the source branch is 'main')
+  await page.selectOption('text=Source None /', 'main');
+
+  await browser.close();
+}
+
+enableGithubPages('your_username', 'your_password', 'your_repo', 'your_authy_api_key', 'your_authy_id').catch(console.error);
+```
+
+Please note:
+
+This script assumes that you're using Authy for 2FA and that you have the Authy OneTouch API enabled. If you're using a different 2FA method, this script will not work.
+The Authy API key and ID are sensitive information. Be careful with how you handle and store these values.
+Automating a login process, especially a 2FA-protected login process, can be risky and is generally not recommended. Misuse of automation tools can lead to your account being limited or blocked.
+The selectors used in the script (such as 'input[name="login"]') are based on the current structure of GitHub's login page and settings page. If GitHub changes these pages, the script may stop working.
