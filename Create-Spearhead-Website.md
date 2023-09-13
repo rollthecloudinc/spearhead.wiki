@@ -470,3 +470,93 @@ if err != nil {
 ```
 
 Please note that you need a GitHub access token with the repo scope to create an environment. You can generate a personal access token in the settings of your GitHub account. Also, please note that the GitHub API is rate-limited, so be aware of these limits and ensure your application respects them.
+
+## Add a Repo Secret
+
+To get the public key of the repository and encrypt a secret value, you can use the ActionsService.GetRepoPublicKey method from the go-github library to get the public key, and then use the sodium library to encrypt the value.
+
+Here is a sample function:
+
+```go
+package main
+
+import (
+	"context"
+	"encoding/base64"
+	"github.com/google/go-github/v33/github"
+	"golang.org/x/crypto/nacl/box"
+	"crypto/rand"
+)
+
+type RepoSecretArgs struct {
+	Ctx          context.Context
+	Client       *github.Client
+	RepoName     string
+	RepoOwner    string
+	SecretName   string
+	SecretValue  string
+}
+
+// AddRepoSecret creates or updates a repository secret
+func AddRepoSecret(args *RepoSecretArgs) error {
+	// Get the public key
+	key, _, err := args.Client.Actions.GetRepoPublicKey(args.Ctx, args.RepoOwner, args.RepoName)
+	if err != nil {
+		return err
+	}
+
+	// Decode the public key
+	publicKeyBytes, err := base64.StdEncoding.DecodeString(*key.Key)
+	if err != nil {
+		return err
+	}
+
+	var publicKey [32]byte
+	copy(publicKey[:], publicKeyBytes)
+
+	// Encrypt the secret
+	nonce := make([]byte, 24)
+	if _, err := rand.Read(nonce); err != nil {
+		return err
+	}
+
+	encryptedSecret := box.Seal(nonce, []byte(args.SecretValue), (*[24]byte)(nonce), &publicKey, nil)
+
+	// Base64 encode the encrypted secret
+	encryptedValue := base64.StdEncoding.EncodeToString(encryptedSecret)
+
+	// Create the secret
+	secret := &github.EncryptedSecret{
+		Name:           args.SecretName,
+		KeyID:          *key.KeyID,
+		EncryptedValue: encryptedValue,
+	}
+
+	_, err = args.Client.Actions.CreateOrUpdateRepoSecret(args.Ctx, args.RepoOwner, args.RepoName, secret)
+	if err != nil {
+		return err
+	}
+
+	return nil
+}
+```
+
+You can call the function like this:
+
+```go
+args := &RepoSecretArgs{
+	Ctx:         context.Background(),
+	Client:      client, // your configured github client
+	RepoName:    "my-repo",
+	RepoOwner:   "repo-owner",
+	SecretName:  "my-secret",
+	SecretValue: "hello",
+}
+
+err := AddRepoSecret(args)
+if err != nil {
+	// handle error
+}
+```
+
+Please note: The secret value is encrypted using the NaCl box construction, which is a public-key authenticated encryption scheme. Also, the GitHub API has rate limits, and authenticated requests get a higher limit than unauthenticated requests. Please be aware of these limits and ensure your application respects them.
