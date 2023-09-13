@@ -53,6 +53,20 @@ Anything under rollthecloudinc doesn't require this since one has already been c
 * Github app needs permission to create new access token for owner
 * Github App needs permission to create owner secret using access token.
 
+> Creating a Personal Access Token (PAT) programmatically is not supported by GitHub due to security reasons. Tokens grant extensive access to your account, making it a high-risk operation if not handled securely.
+
+The recommended way to create a PAT is manually through the GitHub web interface:
+
+Go to your GitHub settings (click on your profile picture in the upper right corner and select "Settings").
+On the settings page, select "Developer settings" in the bottom left.
+Select "Personal access tokens".
+Click on "Generate new token".
+Give your token a descriptive name, select the scopes it should have, and click "Generate token".
+Make sure to copy your new personal access token now. You won’t be able to see it again!
+Then, you can use this token in your application. If you need to use a token in a CI/CD pipeline or a cloud service, make sure to use a secure way to store it, like secrets in GitHub Actions, environment variables on your CI/CD server, or a secure vault service.
+
+If you are developing an application that needs to access a user's account, consider implementing OAuth instead. This way, users can grant your app the necessary permissions without sharing their personal access tokens with you. The go-github library provides some support for the OAuth flow. Check out the GitHub API documentation and the go-github documentation for more details.
+
 ### Bidirectional Write Access
 
 The SITE repository needs to be able to write to the BUILD repository to deploy the site. The BUILD repository is what contains the static assets that are hosted on the cloud vendor of choice.
