@@ -289,3 +289,90 @@ if err != nil {
 }
 // use branch
 ```
+
+## Generate ssh deploy key and upload
+
+Sure, here is how you can separate the functions:
+
+```go
+package main
+
+import (
+	"context"
+	"crypto/rand"
+	"crypto/rsa"
+	"crypto/x509"
+	"encoding/pem"
+	"github.com/google/go-github/v33/github"
+	"golang.org/x/crypto/ssh"
+)
+
+// GenerateSSHKeyPair generates a new SSH key pair
+func GenerateSSHKeyPair() (privateKey *rsa.PrivateKey, publicKey string, err error) {
+	privateKey, err = rsa.GenerateKey(rand.Reader, 2048)
+	if err != nil {
+		return nil, "", err
+	}
+
+	publicRsaKey, err := ssh.NewPublicKey(&privateKey.PublicKey)
+	if err != nil {
+		return nil, "", err
+	}
+
+	publicKeyBytes := ssh.MarshalAuthorizedKey(publicRsaKey)
+
+	return privateKey, string(publicKeyBytes), nil
+}
+
+type DeployKeyArgs struct {
+	Ctx      context.Context
+	Client   *github.Client
+	RepoName string
+	RepoOwner string
+	KeyTitle string
+	PublicKey string
+}
+
+// AddDeployKey adds a public key as a deploy key to a repository
+func AddDeployKey(args *DeployKeyArgs) (*github.Key, error) {
+	deployKey := &github.Key{
+		Title:     github.String(args.KeyTitle),
+		Key:       github.String(args.PublicKey),
+		ReadOnly:  github.Bool(false),
+	}
+
+	key, _, err := args.Client.Repositories.CreateKey(args.Ctx, args.RepoOwner, args.RepoName, deployKey)
+	if err != nil {
+		return nil, err
+	}
+
+	return key, nil
+}
+```
+
+You can now call these functions like this:
+
+```go
+privateKey, publicKey, err := GenerateSSHKeyPair()
+if err != nil {
+	// handle error
+}
+
+// Remember to securely store the private key if you need it later
+
+args := &DeployKeyArgs{
+	Ctx:       context.Background(),
+	Client:    client, // your configured github client
+	RepoName:  "my-repo",
+	RepoOwner: "repo-owner",
+	KeyTitle:  "my-deploy-key",
+	PublicKey: publicKey,
+}
+
+key, err := AddDeployKey(args)
+if err != nil {
+	// handle error
+}
+
+// use key
+```
