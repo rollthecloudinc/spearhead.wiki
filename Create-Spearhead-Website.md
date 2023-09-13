@@ -376,3 +376,80 @@ if err != nil {
 
 // use key
 ```
+
+## Create Github Repo Environment
+
+Creating an environment on a GitHub repository requires the use of the GitHub REST API. Unfortunately, the go-github library does not currently support this endpoint.
+
+However, you can create a function that uses the net/http package to make the necessary API call. Here is an example:
+
+```go
+package main
+
+import (
+	"bytes"
+	"context"
+	"encoding/json"
+	"fmt"
+	"net/http"
+)
+
+type EnvironmentArgs struct {
+	Ctx            context.Context
+	AccessToken    string
+	RepoName       string
+	RepoOwner      string
+	EnvironmentName string
+	BranchName      string
+}
+
+func CreateEnvironment(args *EnvironmentArgs) error {
+	url := fmt.Sprintf("https://api.github.com/repos/%s/%s/environments/%s", args.RepoOwner, args.RepoName, args.EnvironmentName)
+
+	requestBody, err := json.Marshal(map[string]string{
+		"deployment_branch": args.BranchName,
+	})
+
+	if err != nil {
+		return err
+	}
+
+	req, err := http.NewRequest("PUT", url, bytes.NewBuffer(requestBody))
+	if err != nil {
+		return err
+	}
+
+	req.Header.Set("Authorization", "Bearer "+args.AccessToken)
+	req.Header.Set("Accept", "application/vnd.github.v3+json")
+
+	client := &http.Client{}
+	resp, err := client.Do(req)
+	if err != nil {
+		return err
+	}
+	defer resp.Body.Close()
+
+	if resp.StatusCode != 201 {
+		return fmt.Errorf("failed to create environment: %s", resp.Status)
+	}
+
+	return nil
+}
+You can call the function like this:
+
+args := &EnvironmentArgs{
+	Ctx:            context.Background(),
+	AccessToken:    "your-github-access-token", // your GitHub access token
+	RepoName:       "my-repo",
+	RepoOwner:      "repo-owner",
+	EnvironmentName: "dev",
+	BranchName:      "dev",
+}
+
+err := CreateEnvironment(args)
+if err != nil {
+	// handle error
+}
+```
+
+Please note that you need a GitHub access token with the repo scope to create an environment. You can generate a personal access token in the settings of your GitHub account. Also, please note that the GitHub API is rate-limited, so be aware of these limits and ensure your application respects them.
