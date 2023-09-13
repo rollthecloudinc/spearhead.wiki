@@ -435,8 +435,11 @@ func CreateEnvironment(args *EnvironmentArgs) error {
 
 	return nil
 }
+```
+
 You can call the function like this:
 
+```go
 args := &EnvironmentArgs{
 	Ctx:            context.Background(),
 	AccessToken:    "your-github-access-token", // your GitHub access token
