@@ -231,6 +231,10 @@ Please note that the owner must have the necessary permissions to create a repos
 
 ## Create branch
 
+Sure, creating a new branch involves two steps: first getting the commit hash of the branch you want to base your new branch from, and then creating the reference for the new branch.
+
+Here is an example of how you can do that:
+
 ```go
 package main
 
