@@ -165,3 +165,66 @@ POST /website/fleek
 Azure go SDK nor REST API provides means of easily updating host name.
 
 <img width="1440" alt="Screen Shot 2022-10-31 at 6 14 52 PM" src="https://user-images.githubusercontent.com/73197190/199120468-b5ea73fb-b5cc-43cf-a299-6d30b470114f.png">
+
+--------
+
+## Create Repo
+
+Sure, you can also make the owner configurable by adding it to the RepoCreationArgs struct.
+
+Here is how you can modify the function:
+
+```go
+package main
+
+import (
+	"context"
+	"github.com/google/go-github/v33/github"
+)
+
+type RepoCreationArgs struct {
+	Ctx        context.Context
+	Client     *github.Client
+	RepoName   string
+	IsPrivate  bool
+	Owner      string
+}
+
+// CreateRepoFromTemplate creates a new repository using rollthecloudinc/spearhead as a template
+func CreateRepoFromTemplate(args *RepoCreationArgs) (*github.Repository, error) {
+	templateRepo := "spearhead"
+	templateOwner := "rollthecloudinc" // replace with template owner username
+
+	newRepo := &github.TemplateRepoRequest{
+		Name:    &args.RepoName,
+		Private: &args.IsPrivate,
+	}
+
+	repo, _, err := args.Client.Repositories.CreateFromTemplate(args.Ctx, templateOwner, templateRepo, newRepo)
+	if err != nil {
+		return nil, err
+	}
+
+	return repo, nil
+}
+```
+
+Now, you can specify the owner when calling the function:
+
+```go
+args := &RepoCreationArgs{
+	Ctx:       context.Background(),
+	Client:    client, // your configured github client
+	RepoName:  "my-new-repo",
+	IsPrivate: true,
+	Owner:     "new-owner",
+}
+
+repo, err := CreateRepoFromTemplate(args)
+if err != nil {
+	// handle error
+}
+```
+
+// use repo
+Please note that the owner must have the necessary permissions to create a repository from the template.
