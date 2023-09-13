@@ -228,3 +228,60 @@ if err != nil {
 
 // use repo
 Please note that the owner must have the necessary permissions to create a repository from the template.
+
+## Create branch
+
+```go
+package main
+
+import (
+	"context"
+	"github.com/google/go-github/v33/github"
+)
+
+type BranchCreationArgs struct {
+	Ctx         context.Context
+	Client      *github.Client
+	RepoName    string
+	NewBranch   string
+	BaseBranch  string
+	RepoOwner   string
+}
+
+// CreateBranch creates a new branch from an existing branch
+func CreateBranch(args *BranchCreationArgs) (*github.Reference, error) {
+	// Get the commit hash of the base branch
+	baseRef, _, err := args.Client.Git.GetRef(args.Ctx, args.RepoOwner, args.RepoName, "refs/heads/"+args.BaseBranch)
+	if err != nil {
+		return nil, err
+	}
+
+	newRef := &github.Reference{
+		Ref:    github.String("refs/heads/" + args.NewBranch),
+		Object: &github.GitObject{SHA: baseRef.Object.SHA},
+	}
+
+	branch, _, err := args.Client.Git.CreateRef(args.Ctx, args.RepoOwner, args.RepoName, newRef)
+	if err != nil {
+		return nil, err
+	}
+
+	return branch, nil
+}
+And you can call it like this:
+
+args := &BranchCreationArgs{
+	Ctx:        context.Background(),
+	Client:     client, // your configured github client
+	RepoName:   "my-repo",
+	NewBranch:  "dev",
+	BaseBranch: "main",
+	RepoOwner:  "repo-owner",
+}
+
+branch, err := CreateBranch(args)
+if err != nil {
+	// handle error
+}
+// use branch
+```
